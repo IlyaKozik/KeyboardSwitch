@@ -2,7 +2,7 @@
 
 Switch compatible Logitech Bluetooth keyboards and mice to the same Easy-Switch channel. Pair each device with the same computer on each channel.
 
-On Windows, run [Caps Shortcuts.bat](Windows/Caps%20Shortcuts.bat). On macOS, run `bash Mac/caps-shortcuts.sh` from this folder. Keep `switch_host.py` beside the shell script.
+On Windows, run [KeyboardSwitch.bat](Windows/KeyboardSwitch.bat). On macOS, run `bash Mac/KeyboardSwitch.sh` from this folder. Keep `switch_host.py` beside the shell script.
 
 Hold **Caps Lock**, press **1**, **2**, or **3**, then release both keys. A new shortcut cancels pending retries. Press **Ctrl+C** to stop listening.
 

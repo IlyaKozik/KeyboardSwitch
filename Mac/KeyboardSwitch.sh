@@ -1,5 +1,5 @@
 #!/bin/bash
-# Run via Run.command on macOS. Leave existing hidutil remaps alone.
+# Run with bash KeyboardSwitch.sh on macOS. Leave existing hidutil remaps alone.
 set -eu
 if ! /usr/bin/xcode-select -p >/dev/null 2>&1; then
     echo "Install Apple Command Line Tools with xcode-select --install and retry."
